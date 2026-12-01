@@ -1,55 +1,29 @@
 ---
-title: YOUR NAME
+title: Muhammed Mert Aybar
 ---
-
-# Hi, I'm YOUR NAME 👋
-
+# Hi, I'm Muhammed Mert Aybar 👋
 Computer Engineering student at **Bahçeşehir University**.
-This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
-
-**Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
-
-📫 [GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com
-
+Welcome to my portfolio for CMP2003 - Data Structures & Algorithms (2026-2027).
+## Technical Skills
+C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
+[My GitHub Profile](https://github.com/mertaybar)
 ---
-
-## 🧱 CMP2003 Labs
-
+## CMP2003 Labs
 | Lab | Topic | What I built | Code |
-|:---:|-------|--------------|:----:|
-| 1 | Git Introduction | My first repository, commits and pushes | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab01-git-introduction) |
-| 2 | Functions & Arrays | C++ functions working on arrays | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab02-functions-arrays) |
-| 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab03-complexity-analysis) |
-| 4 | Array List | A dynamic array list: insert, remove, search | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab04-array-list) |
-| 5 | Linked List | Singly linked list: inserts, delete, deep copy | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab05-linked-list) |
-| 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
-| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab07-stacks-queues) |
-| 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab08-searching-hashing) |
-| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab09-sorting) |
-
-> Delete the rows of labs you did not do, and edit "What I built" in your own words.
-
+|---|---|---|---|
+| 2 | Functions & Arrays | Practiced C++ functions and array operations. | [View](https://github.com/mertaybar/mertaybar.github.io/tree/main/labs/lab02-functions-arrays) |
+| 3 | Complexity Analysis | Compared algorithm performance and time complexity. | [View](https://github.com/mertaybar/mertaybar.github.io/tree/main/labs/lab03-complexity-analysis) |
+| 4 | Array List | Worked with dynamic arrays, insertion and deletion. | [View](https://github.com/mertaybar/mertaybar.github.io/tree/main/labs/lab04-array-list) |
+| 5 | Linked List | Practiced linked list operations and memory management. | [View](https://github.com/mertaybar/mertaybar.github.io/tree/main/labs/lab05-linked-list) |
+| 6 | Recursion | Explored recursive functions and array-based linked lists. | [View](https://github.com/mertaybar/mertaybar.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
+| 9 | Sorting | Practiced selection, insertion, merge and quick sort. | [View](https://github.com/mertaybar/mertaybar.github.io/tree/main/labs/lab09-sorting) |
 ---
-
-## 📈 Big-O cheat sheet (what I learned)
-
-| Structure / algorithm | Search | Insert | Delete |
-|---|:---:|:---:|:---:|
-| Array list | O(n) | O(n) | O(n) |
-| Linked list | O(n) | O(1) at the front | O(n) |
-| Stack / Queue | – | O(1) | O(1) |
-| Binary search (sorted array) | O(log n) | – | – |
-| Hash table | O(1) average | O(1) average | – |
-
-| Sort | Best | Worst |
-|---|:---:|:---:|
-| Selection sort | O(n²) | O(n²) |
-| Insertion sort | O(n) | O(n²) |
-| Merge sort | O(n log n) | O(n log n) |
-| Quick sort | O(n log n) | O(n²) |
-
+## My Favorite Lab
+**Lab 9 - Sorting Algorithms**
+This lab helped me understand different sorting
+techniques and their time complexity.
 ---
-
-## 💡 My favorite lab
-
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+## About Me
+I am interested in software engineering,
+algorithm design and developing efficient
+software solutions.
