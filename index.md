@@ -9,6 +9,7 @@ C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 [My GitHub Profile](https://github.com/mertaybar)
 ---
 ## CMP2003 Labs
+
 | Lab | Topic | What I built | Code |
 |---|---|---|---|
 | 2 | Functions & Arrays | Practiced C++ functions and array operations. | [View](https://github.com/mertaybar/mertaybar.github.io/tree/main/labs/lab02-functions-arrays) |
@@ -17,6 +18,7 @@ C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 | 5 | Linked List | Practiced linked list operations and memory management. | [View](https://github.com/mertaybar/mertaybar.github.io/tree/main/labs/lab05-linked-list) |
 | 6 | Recursion | Explored recursive functions and array-based linked lists. | [View](https://github.com/mertaybar/mertaybar.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
 | 9 | Sorting | Practiced selection, insertion, merge and quick sort. | [View](https://github.com/mertaybar/mertaybar.github.io/tree/main/labs/lab09-sorting) |
+
 ---
 ## My Favorite Lab
 **Lab 9 - Sorting Algorithms**
